@@ -1,7 +1,7 @@
 # 💻 Лабораторная работа №3 по предмету "Стандартизация Программного Обеспечения"
 **Программа рассчёта Метрики потока данных**
 
-> ### 📥 [Скачать программу (.exe)]((https://github.com/Kaz1mier/Lab3-StandardizationOfSoftwareTraining/releases/download/v1.0/Lab3.exe)) 
+> ### 📥 [Скачать программу (.exe)](https://github.com/Kaz1mier/Lab3-StandardizationOfSoftwareTraining/releases/download/v1.0/Lab3.exe) 
 
 ---
 
